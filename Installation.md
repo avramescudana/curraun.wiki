@@ -1,3 +1,97 @@
+## Introduction
+Welcome to the installation guide for Curraun, a PyGlasma GPU solver. This document will help you set up and run Curraun on your local machine.
+
+## Prerequisites
+Before you begin, ensure you have met the following requirements:
+- Python version 3.x
+- [Anaconda](https://www.anaconda.com/distribution/)
+- CUDA-compatible NVIDIA GPU and drivers
+
+## Installation Steps
+
+### Step 1: Check CUDA Version
+If you intend to use the GPU version of the code, you need a [CUDA](https://www.nvidia.com/en-gb/geforce/technologies/cuda/)-capable NVIDIA graphics card. Additionally, GPU drivers must be installed. 
+To check the CUDA version, use the following commands:
+```bash
+nvidia-smi
+nvcc --version
+```
+Remember the CUDA version `$CUDA_VERSION`, as it will be important for the installation of `CuPy`.
+
+### Step 2: Clone the Repository
+```bash
+git clone https://github.com/avramescudana/curraun.git
+cd curraun
+```
+
+### Step 3: Install Dependencies
+
+#### Using `conda`
+1. **Create a Custom Python Environment**
+   ```bash
+   mkdir $LOCATION/condacurraun
+   conda create --prefix $LOCATION/condacurraun
+   conda activate $LOCATION/condacurraun
+   ```
+   Replace `$LOCATION` with your desired location.
+
+2. **Install Python**
+   Install the latest Python version compatible with `CuPy` according to the [`CuPy` documentation](https://docs.cupy.dev/en/stable/install.html#installation):
+   ```bash
+   conda install python=3.12
+   ```
+
+3. **Install `CuPy` and `CUDA Toolkit`**
+   Install `CuPy` and the `CUDA Toolkit` compatible with your `$CUDA_VERSION`:
+   ```bash
+   conda install -c conda-forge cupy cudatoolkit=$CUDA_VERSION
+   ```
+   Note: As of Dec 23, the latest version of the `CUDA Toolkit` available through the Anaconda channel `conda-forge` is 11.8. If your `$CUDA_VERSION` is >= 11.8, install this one.
+
+4. **Install Remaining Necessary Packages**
+   ```bash
+   conda install numba tqdm matplotlib jupyter
+   ```
+   - [ ] Verify if these are all the necessary packages.
+   - [ ] Split the packages into mandatory (like `numba`) and auxiliary (like `matplotlib`).
+
+#### Using `pip`
+For this installation, you may use your local Python >= 3.6; otherwise, `Numba` won't be compatible. If you need a specific custom version `$PYTHON_VERSION` of Python, you may install one using Conda:
+```bash
+mkdir condapython$PYTHON_VERSION
+conda create --prefix $LOCATION/condapython$PYTHON_VERSION/
+conda activate $LOCATION/condapython$PYTHON_VERSION
+conda install python=$PYTHON_VERSION
+```
+
+1. **Install `CuPy` and `CUDA Toolkit`**
+   Use `pip` to install both `CuPy` and `CUDA Toolkit`. Carefully check the [documentation](https://docs.cupy.dev/en/stable/install.html#installing-cupy-from-pypi) and choose the version of `cupy-cudaXYZ` compatible with your `$CUDA_VERSION`:
+   ```bash
+   pip install cupy-cudaXYZ
+   ```
+
+2. **Install Remaining Packages**
+   ```bash
+   pip install numba tqdm matplotlib jupyter
+   ```
+   - [ ] Verify if these are all the necessary packages.
+
+### Step 4: Verify Installation
+Launch a Jupyter Notebook to ensure everything is working:
+```bash
+jupyter notebook
+```
+
+## Troubleshooting
+If you encounter any issues, refer to the [Troubleshooting Guide](link-to-troubleshooting-guide) or contact the maintainers.
+
+---
+
+Feel free to customize and update this guide on your [Installation](https://github.com/avramescudana/curraun/wiki/Installation) page.
+
+
+---
+Old tutorial
 #### Check CUDA version
 If you intend to use the GPU version of the code, you need a [CUDA](https://www.nvidia.com/en-gb/geforce/technologies/cuda/)-capable NVIDIA graphics card. Additionally, GPU drivers have to be installed. Assuming they are, check the CUDA version using
 
