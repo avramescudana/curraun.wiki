@@ -49,11 +49,18 @@ cd curraun
    Note: As of Dec 23, the latest version of the `CUDA Toolkit` available through the Anaconda channel `conda-forge` is 11.8. If your `$CUDA_VERSION` is >= 11.8, install this one.
 
 4. **Install Remaining Necessary Packages**
+- The following packages are mandatory for the `main` branch
    ```bash
-   conda install numba tqdm matplotlib jupyter
+   conda install numba numpy tqdm pickle
    ```
-   - [ ] Verify if these are all the necessary packages.
-   - [ ] Split the packages into mandatory (like `numba`) and auxiliary (like `matplotlib`).
+- The following packages are for plotting and using interactive notebooks
+   ```bash
+   conda install matplotlib seaborn jupyter
+   ```
+- The following packages are needed for the `wong` branch
+   ```bash
+   conda install scipy
+   ```
 
 #### Using `pip`
 For this installation, you may use your local Python >= 3.6; otherwise, `Numba` won't be compatible. If you need a specific custom version `$PYTHON_VERSION` of Python, you may install one using Conda:
