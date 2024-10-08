@@ -90,12 +90,7 @@ jupyter notebook
 ```
 
 ## Troubleshooting
-If you encounter any issues, refer to the [Troubleshooting Guide](link-to-troubleshooting-guide) or contact the maintainers.
-
----
-
-Feel free to customize and update this guide on your [Installation](https://github.com/avramescudana/curraun/wiki/Installation) page.
-
+If you encounter any issues, contact the maintainers.
 
 ---
 Old tutorial
