@@ -4,7 +4,7 @@ The code has 3 main modules, with more features currently under development.
 As originally forked from David Mülller. Features include:
 - Numerical solver for glasma fields in terms of gauge links
 - MV model initial conditions
-- SU(2) and SU(3) gauge groups
+- SU($2$) and SU($3$) gauge groups
 - Energy density of the glasma
 - Energy momentum tensor of the glasma
 - Landau matching for coupling to hydrodynamics
