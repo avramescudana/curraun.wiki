@@ -40,8 +40,7 @@ conda install -c conda-forge cupy cudatoolkit=$CUDA_VERSION
 
 It turns out that at this date *(Dec 23)* the latest version of the `CUDA Toolkit` available through the Anaconda channel `conda-forge` is 11.8, [link here](https://anaconda.org/conda-forge/cudatoolkit) so if your `$CUDA_VERSION`>=11.8, install this one. The installation with `pip` has newer versions of `CUDA Toolkit` but this should't be a problem. 
 
-Finally, install the remianing necessary packages. Conda should take care of the package version but lately it has been slow so prepare to wait for a while... A possible sollution would be [Libmamba](https://www.anaconda.com/blog/a-faster-conda-for-a-growing-community).
-- [ ] Look into `Libmamba`
+Finally, install the remianing necessary packages. 
 
 ```
 conda install numba tqdm matplotlib jupyter
@@ -49,7 +48,6 @@ conda install numba tqdm matplotlib jupyter
 
 - [ ] Check if these are all the necessary packages
 - [ ] Split the packages into mandatory (like `numba`) and auxiliary (like `matplotlib`)
-- [ ] Create a [Conda environment YAML file](https://saturncloud.io/blog/how-to-create-a-conda-environment-based-on-a-yaml-file-a-guide-for-data-scientists/) to install all these packages in one go
 
 #### Using pip
 
