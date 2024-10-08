@@ -18,13 +18,13 @@ nvcc --version
 ```
 Remember the CUDA version `$CUDA_VERSION`, as it will be important for the installation of `CuPy`.
 
-### Step 2: Clone the Repository
+### Step 2: Clone the repository
 ```bash
 git clone https://github.com/avramescudana/curraun.git
 cd curraun
 ```
 
-### Step 3: Install Dependencies
+### Step 3: Install dependencies
 
 #### Using `conda`
 1. **Create a Custom Python Environment**
