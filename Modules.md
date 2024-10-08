@@ -1,4 +1,4 @@
-The code has 3 main modules, with more features currently under development.
+The code has 3 main modules, with more features currently under development. The `main` branch contains the glasma solver, all other branches are built alongside this solver.
 
 ### `main` branch 
 As originally forked from David Mülller. Features include:
