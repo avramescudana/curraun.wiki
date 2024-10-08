@@ -78,10 +78,10 @@ conda install python=$PYTHON_VERSION
    ```
 
 2. **Install Remaining Packages**
+- The same packages as in Step 4 for the `conda` installation, install them using `pip`, for example
    ```bash
-   pip install numba tqdm matplotlib jupyter
+   pip install numba 
    ```
-   - [ ] Verify if these are all the necessary packages.
 
 ### Step 4: Verify Installation
 Launch a Jupyter Notebook to ensure everything is working:
