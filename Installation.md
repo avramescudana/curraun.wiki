@@ -90,7 +90,7 @@ Launch a Jupyter Notebook to ensure everything is working:
 ```bash
 jupyter notebook
 ```
-The notebooks may be found in the folder 'notebooks'.
+The notebooks may be found in the folder [notebooks](https://github.com/avramescudana/curraun/tree/master/notebooks).
 
 ## Troubleshooting
 If you encounter any issues, contact the maintainers.
