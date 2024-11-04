@@ -36,12 +36,14 @@ cd curraun
    Replace `$LOCATION` with your desired location.
 
 2. **Install Python**
+
    Install the latest Python version compatible with `CuPy` according to the [`CuPy` documentation](https://docs.cupy.dev/en/stable/install.html#installation):
    ```bash
    conda install python=3.12
    ```
 
 3. **Install `CuPy` and `CUDA Toolkit`**
+
    Install `CuPy` and the `CUDA Toolkit` compatible with your `$CUDA_VERSION`:
    ```bash
    conda install -c conda-forge cupy cudatoolkit=$CUDA_VERSION
