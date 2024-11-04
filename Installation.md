@@ -9,7 +9,7 @@ Before you begin, ensure you have met the following requirements:
 
 ## Installation Steps
 
-### Step 1: Check CUDA Version
+### Step 1: Check CUDA version
 If you intend to use the GPU version of the code, you need a CUDA compatible NVIDIA graphics card. Additionally, GPU drivers must be installed. 
 To check the CUDA version, use the following commands:
 ```bash
@@ -27,7 +27,7 @@ cd curraun
 ### Step 3: Install dependencies
 
 #### Using `conda`
-1. **Create a Custom Python Environment**
+1. **Create a custom Python environment**
    ```bash
    mkdir $LOCATION/condacurraun
    conda create --prefix $LOCATION/condacurraun
@@ -42,7 +42,7 @@ cd curraun
    conda install python=3.12
    ```
 
-3. **Install `CuPy` and `CUDA Toolkit`**
+3. **Install CUDA for Python and the CUDA toolkit**
 
    Install `CuPy` and the `CUDA Toolkit` compatible with your `$CUDA_VERSION`:
    ```bash
