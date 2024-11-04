@@ -3,9 +3,9 @@ Welcome to the installation guide for Curraun, a PyGlasma GPU solver. This docum
 
 ## Prerequisites
 Before you begin, ensure you have met the following requirements:
-- Python version 3.x
+- [Python](https://www.python.org/downloads/), version >= 3.9 recommended
 - [Anaconda](https://www.anaconda.com/distribution/)
-- CUDA-compatible NVIDIA GPU and drivers
+- [CUDA](https://developer.nvidia.com/cuda-toolkit) capable [NVIDIA GPU](https://developer.nvidia.com/cuda-gpus) and drivers
 
 ## Installation Steps
 
