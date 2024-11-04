@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the installation guide for Curraun, a PyGlasma GPU solver. This document will help you set up and run Curraun on your local machine.
+Welcome to the installation guide for Curraun, a PyGlasma GPU solver. This document will help you set up and run ```curraun``` on your local machine.
 
 ## Prerequisites
 Before you begin, ensure you have met the following requirements:
