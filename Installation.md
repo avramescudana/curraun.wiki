@@ -25,8 +25,9 @@ cd curraun
 ```
 
 ### Step 3: Install dependencies
+There are 2 options to install the necessary packages, using `conda` or `pip` as package managers.
 
-#### Using `conda`
+#### Option 1: Using `conda`
 1. **Create a custom Python environment**
    ```bash
    mkdir $LOCATION/condacurraun
@@ -64,7 +65,7 @@ cd curraun
    conda install scipy
    ```
 
-#### Using `pip`
+#### Option 2: Using `pip`
 For this installation, you may use your local Python with version >= 3.6, for older versions ```numba``` isn't be compatible. If you need a specific custom version `$PYTHON_VERSION` of Python, you may install one using ```conda```:
 ```bash
 mkdir condapython$PYTHON_VERSION
