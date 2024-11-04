@@ -50,7 +50,7 @@ cd curraun
    ```
    Note: As of Dec 23, the latest version of the `CUDA Toolkit` available through the Anaconda channel `conda-forge` is 11.8. If your `$CUDA_VERSION` is >= 11.8, install this one.
 
-4. **Install Remaining Necessary Packages**
+4. **Install the remaining necessary packages**
 - The following packages are mandatory for the `main` branch
    ```bash
    conda install numba numpy tqdm pickle
