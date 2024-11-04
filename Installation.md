@@ -10,7 +10,7 @@ Before you begin, ensure you have met the following requirements:
 ## Installation Steps
 
 ### Step 1: Check CUDA Version
-If you intend to use the GPU version of the code, you need a [CUDA](https://www.nvidia.com/en-gb/geforce/technologies/cuda/)-capable NVIDIA graphics card. Additionally, GPU drivers must be installed. 
+If you intend to use the GPU version of the code, you need a CUDA compatible NVIDIA graphics card. Additionally, GPU drivers must be installed. 
 To check the CUDA version, use the following commands:
 ```bash
 nvidia-smi
