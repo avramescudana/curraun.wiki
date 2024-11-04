@@ -1,5 +1,5 @@
-# Structure
+## Structure
 
-# Notebooks
+## Notebooks
 
-# Scripts
+## Scripts
