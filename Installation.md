@@ -65,7 +65,7 @@ cd curraun
    ```
 
 #### Using `pip`
-For this installation, you may use your local Python >= 3.6; otherwise, `Numba` won't be compatible. If you need a specific custom version `$PYTHON_VERSION` of Python, you may install one using Conda:
+For this installation, you may use your local Python with version >= 3.6, for older versions ```numba``` isn't be compatible. If you need a specific custom version `$PYTHON_VERSION` of Python, you may install one using ```conda```:
 ```bash
 mkdir condapython$PYTHON_VERSION
 conda create --prefix $LOCATION/condapython$PYTHON_VERSION/
@@ -73,13 +73,13 @@ conda activate $LOCATION/condapython$PYTHON_VERSION
 conda install python=$PYTHON_VERSION
 ```
 
-1. **Install `CuPy` and `CUDA Toolkit`**
+1. **Install CUDA for Python and the CUDA toolkit**
    Use `pip` to install both `CuPy` and `CUDA Toolkit`. Carefully check the [documentation](https://docs.cupy.dev/en/stable/install.html#installing-cupy-from-pypi) and choose the version of `cupy-cudaXYZ` compatible with your `$CUDA_VERSION`:
    ```bash
    pip install cupy-cudaXYZ
    ```
 
-2. **Install Remaining Packages**
+2. **Install the remaining necessary packages**
 - The same packages as in Step 4 for the `conda` installation, install them using `pip`, for example
    ```bash
    pip install numba 
@@ -90,6 +90,7 @@ Launch a Jupyter Notebook to ensure everything is working:
 ```bash
 jupyter notebook
 ```
+The notebooks may be found in the folder 'notebooks'.
 
 ## Troubleshooting
 If you encounter any issues, contact the maintainers.
